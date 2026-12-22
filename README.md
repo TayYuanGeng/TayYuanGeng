@@ -3,9 +3,8 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/TayYuanGeng"><img src="https://komarev.com/ghpvc/?username=TayYuanGeng&style=for-the-badge&color=ffb000&label=Profile+Views" alt="Profile Views"></a>
-  <a href="https://linkedin.com/in/tay-yuan-geng" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Tay_Yuan_Geng-000000?style=for-the-badge&logo=linkedin&logoColor=ffb000" alt="LinkedIn"></a>
-  <a href="./TayYuanGeng_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/Resume-Download-ffb000?style=for-the-badge&logo=adobeacrobatreader&logoColor=black&labelColor=000000" alt="Resume"></a>
+  <a href="https://github.com/YOUR-USERNAME"><img src="https://komarev.com/ghpvc/?username=YOUR-USERNAME&style=for-the-badge&color=ffb000&label=Profile+Views" alt="Profile Views"></a>
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Tay_Yuan_Geng-000000?style=for-the-badge&logo=linkedin&logoColor=ffb000" alt="LinkedIn"></a>
 </p>
 
 <p align="center">
@@ -17,6 +16,19 @@
   <img src="./assets/skills.svg" alt="Skill ratings" width="100%">
 </div>
 
+<br>
+
+<div align="center">
+  <img src="./assets/triage.svg" alt="Animated memory forensics triage in Volatility that ends with the case closed" width="100%">
+</div>
+
+<h3 align="center"><code>// currently tracking</code></h3>
+<p align="center"><sub>Newest additions to the CISA Known Exploited Vulnerabilities catalog. Refreshed daily by a GitHub Action.</sub></p>
+
+<!-- KEV:START -->
+<p align="center"><sub>Feed populates on the first workflow run.</sub></p>
+<!-- KEV:END -->
+
 <p align="center">
-  <code>GCFA</code> &nbsp; <code>CCDL2</code> &nbsp; <code>eJPT</code> &nbsp; <code>CCNA</code>
+  <code>GCFA</code> &nbsp; <code>CCD</code> &nbsp; <code>eJPT</code> &nbsp; <code>CCNA</code>
 </p>
