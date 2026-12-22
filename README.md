@@ -3,8 +3,8 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/YOUR-USERNAME"><img src="https://komarev.com/ghpvc/?username=YOUR-USERNAME&style=for-the-badge&color=ffb000&label=Profile+Views" alt="Profile Views"></a>
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Tay_Yuan_Geng-000000?style=for-the-badge&logo=linkedin&logoColor=ffb000" alt="LinkedIn"></a>
+  <a href="https://github.com/TayYuanGeng"><img src="https://komarev.com/ghpvc/?username=TayYuanGeng&style=for-the-badge&color=ffb000&label=Profile+Views" alt="Profile Views"></a>
+  <a href="https://www.linkedin.com/in/tay-yuan-geng" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Tay_Yuan_Geng-000000?style=for-the-badge&logo=linkedin&logoColor=ffb000" alt="LinkedIn"></a>
 </p>
 
 <p align="center">
