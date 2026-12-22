@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/TayYuanGeng"><img src="https://komarev.com/ghpvc/?username=TayYuanGeng&style=for-the-badge&color=ffb000&label=Profile+Views" alt="Profile Views"></a>
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Tay_Yuan_Geng-000000?style=for-the-badge&logo=linkedin&logoColor=ffb000" alt="LinkedIn"></a>
+  <a href="https://linkedin.com/in/tay-yuan-geng" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Tay_Yuan_Geng-000000?style=for-the-badge&logo=linkedin&logoColor=ffb000" alt="LinkedIn"></a>
   <a href="./TayYuanGeng_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/Resume-Download-ffb000?style=for-the-badge&logo=adobeacrobatreader&logoColor=black&labelColor=000000" alt="Resume"></a>
 </p>
 
