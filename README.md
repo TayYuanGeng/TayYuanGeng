@@ -18,5 +18,5 @@
 </div>
 
 <p align="center">
-  <code>GCFA</code> &nbsp; <code>CCD</code> &nbsp; <code>eJPT</code> &nbsp; <code>CCNA</code>
+  <code>GCFA</code> &nbsp; <code>CCDL2</code> &nbsp; <code>eJPT</code> &nbsp; <code>CCNA</code>
 </p>
