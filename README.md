@@ -16,19 +16,6 @@
   <img src="./assets/skills.svg" alt="Skill ratings" width="100%">
 </div>
 
-<br>
-
-<div align="center">
-  <img src="./assets/triage.svg" alt="Animated memory forensics triage in Volatility that ends with the case closed" width="100%">
-</div>
-
-<h3 align="center"><code>// currently tracking</code></h3>
-<p align="center"><sub>Newest additions to the CISA Known Exploited Vulnerabilities catalog. Refreshed daily by a GitHub Action.</sub></p>
-
-<!-- KEV:START -->
-<p align="center"><sub>Feed populates on the first workflow run.</sub></p>
-<!-- KEV:END -->
-
 <p align="center">
   <code>GCFA</code> &nbsp; <code>CCD</code> &nbsp; <code>eJPT</code> &nbsp; <code>CCNA</code>
 </p>
