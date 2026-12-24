@@ -1,0 +1,26 @@
+name: Update HTB Sherlocks card
+
+on:
+  schedule:
+    - cron: "43 0 * * *"   # daily, 08:43 Singapore time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Redraw card from HTB
+        env:
+          HTB_TOKEN: ${{ secrets.HTB_TOKEN }}
+        run: python3 scripts/htb_card.py
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update HTB Sherlocks card"
+          git push
