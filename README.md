@@ -16,6 +16,10 @@
   <img src="./assets/skills.svg" alt="Skill ratings" width="100%">
 </div>
 
+<div align="center">
+  <a href="https://app.hackthebox.com/public/users/2341205"><img src="./assets/htb.svg" alt="Hack The Box Sherlocks solved, by category" width="100%"></a>
+</div>
+
 <p align="center">
   <code>GCFA</code> &nbsp; <code>CCD</code> &nbsp; <code>eJPT</code> &nbsp; <code>CCNA</code>
 </p>
